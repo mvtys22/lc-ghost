@@ -1,6 +1,24 @@
 {
   "releases": [
     {
+      "version": "0.21.0",
+      "date": "2026-12-31",
+      "title": "NAVIGATION CORE",
+      "features": [
+        "PATROL i HUNTER korzystają ze wspólnego silnika nawigacji.",
+        "Automatyczne poszukiwanie alternatywnej, bezpiecznej drogi przez mapy zewnętrzne, gdy brakuje pełnych połączeń.",
+        "Rozszerzone wskazówki połączeń map w rejonie Starych Ruin, Orlej Grani, Torneg i Ithan."
+      ],
+      "improvements": [
+        "Obsługa sąsiednich pól przejścia prowadzących do tej samej mapy.",
+        "Ponawianie tymczasowo niedostępnych przejść bez ręcznego otwierania mapy świata.",
+        "Ochrona przed wejściem w niezwiązane z celem jaskinie i budynki; przejścia nadal wymagają potwierdzenia przez klienta."
+      ],
+      "carried": [
+        "Zachowane funkcje i lista zmian 0.20.9 oraz 0.20.8."
+      ]
+    },
+    {
       "version": "0.20.9",
       "date": "2026-12-31",
       "title": "SMART ROUTE",
