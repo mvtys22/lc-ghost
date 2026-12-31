@@ -1,6 +1,24 @@
 {
   "releases": [
     {
+      "version": "0.21.2",
+      "date": "2026-12-31",
+      "title": "DIRECT GATE RECOVERY",
+      "features": [
+        "PATROL/HUNTER: priorytet czynnego bezpośredniego przejścia do mapy docelowej.",
+        "Lokalne obejście przeszkody przez sąsiednie pole zamiast zmiany mapy.",
+        "Diagnostyka powodów odrzucenia przejścia i decyzji nawigacyjnych."
+      ],
+      "improvements": [
+        "Oczekiwanie na asynchroniczne wyznaczenie ścieżki przez klienta.",
+        "Ponawianie dojścia do bramy bez objazdu przez inne mapy, gdy bezpośrednie przejście jest nadal dostępne.",
+        "Natychmiastowe anulowanie ścieżki przecinającej nieprawidłową bramę."
+      ],
+      "carried": [
+        "PATROL RECOVERY z 0.21.1 oraz wspólny silnik nawigacji z 0.21.0."
+      ]
+    },
+    {
       "version": "0.21.1",
       "date": "2026-12-31",
       "title": "PATROL RECOVERY",
