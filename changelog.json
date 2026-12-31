@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "0.21.1",
+      "date": "2026-12-31",
+      "title": "PATROL RECOVERY",
+      "features": [
+        "PATROL: w razie zablokowanego punktu respawnu wybór sąsiedniego dostępnego pola (do 2 kratek).",
+        "FULL PATROL: pomijanie nieosiągalnych punktów i przejście na następną mapę.",
+        "Patrol jednej mapy: automatyczne ponawianie obchodu po krótkim odstępie, z aktywnym wykrywaniem herosa."
+      ],
+      "improvements": [
+        "Ponawianie podejścia do wykrytego herosa zamiast zatrzymania.",
+        "Obsługa braku postępu lub utraty drogi bez wyłączania PATROL."
+      ],
+      "carried": [
+        "Wspólna nawigacja PATROL i HUNTER z 0.21.0."
+      ]
+    },
+    {
       "version": "0.21.0",
       "date": "2026-12-31",
       "title": "NAVIGATION CORE",
