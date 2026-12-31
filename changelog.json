@@ -1,0 +1,55 @@
+{
+  "releases": [
+    {
+      "version": "0.20.9",
+      "date": "2026-12-31",
+      "title": "SMART ROUTE",
+      "features": [
+        "FULL PATROL 2.0: start od najbliższej osiągalnej mapy respawnu.",
+        "Automatyczne planowanie kolejności na podstawie znanych przejść oraz układu świata.",
+        "Przeszukiwanie tylko map respawnu wybranego herosa; bez przypadkowych jaskiń.",
+        "Zapamiętywanie wyliczonej kolejności, pomijanie map już sprawdzonych w cyklu, patrol w obie strony.",
+        "Automatyczny changelog na stronie instalacyjnej.",
+        "Pierwsza aktualizacja przez własny hosting."
+      ],
+      "improvements": [
+        "W razie braku znanej drogi wybór innej osiągalnej mapy respawnu lub oczekiwanie na dane.",
+        "Zachowanie trasy w bieżącym cyklu po napotkaniu dodatkowych map respawnu.",
+        "Usunięcie linku do repozytorium ze strony instalacyjnej."
+      ],
+      "carried": [
+        "PATROL: ograniczenie wchodzenia do niepotrzebnych budynków, ochrona przed przypadkową bramą.",
+        "FULL PATROL: przeszukiwanie map respawnu mijanych podczas dojazdu.",
+        "AUTO X: niezależne przełączniki ochrony przyjaciół i klanowiczów, również w ENEMY HUNT."
+      ]
+    },
+    {
+      "version": "0.20.8",
+      "date": "2026-12-31",
+      "title": "Nawigacja i ochrona sojuszników",
+      "features": [
+        "PATROL: nawigacja bez losowej eksploracji przejść i zbędnych budynków.",
+        "FULL PATROL: sprawdzanie map respawnu wybranego herosa napotkanych w drodze.",
+        "AUTO X: przełączniki Nie atakuj przyjaciół i Nie atakuj klanowiczów."
+      ],
+      "improvements": [
+        "Ochrona przed wejściem na niewłaściwą bramę podczas przejścia.",
+        "Oczekiwanie na potwierdzoną trasę zamiast losowego chodzenia."
+      ],
+      "carried": []
+    },
+    {
+      "version": "0.20.7",
+      "date": "2026-12-30",
+      "title": "Motywy i FULL PATROL",
+      "features": [
+        "10 motywów interfejsu gry i panelu LC GHOST.",
+        "FULL PATROL: przeszukiwanie map herosa w pętli dwukierunkowej."
+      ],
+      "improvements": [
+        "Rozbudowane tekstury i dekoracje, opcjonalne animacje."
+      ],
+      "carried": []
+    }
+  ]
+}

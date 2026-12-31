@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LC GHOST
 // @namespace    LostConnection
-// @version      0.20.8
+// @version      0.20.9
 // @description  Lost Connection Control Center
 // @match        *://*.margonem.pl/*
 // @match        *://*.margonem.com/*
