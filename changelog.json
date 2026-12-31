@@ -1,6 +1,24 @@
 {
   "releases": [
     {
+      "version": "0.21.3",
+      "date": "2026-12-31",
+      "title": "CONTINUOUS PATROL",
+      "features": [
+        "PATROL: szybkie zejście z wejścia na bezpieczne pole, bez zmiany celu.",
+        "Natychmiastowe rozpoczęcie kolejnego odcinka obchodu po zejściu z bramy.",
+        "Wykrywanie herosa już podczas zejścia z wejścia na mapie respawnu."
+      ],
+      "improvements": [
+        "Skrócenie oczekiwania po zmianie mapy do 100 ms, z zachowaniem synchronizacji klienta.",
+        "Krótsze ponawianie obchodu i rozszerzone sprawdzanie lokalnych obejść.",
+        "Zejście z wejścia działa również podczas przejazdu między mapami w HUNTER."
+      ],
+      "carried": [
+        "DIRECT GATE RECOVERY z 0.21.2 i wcześniejsze poprawki."
+      ]
+    },
+    {
       "version": "0.21.2",
       "date": "2026-12-31",
       "title": "DIRECT GATE RECOVERY",
